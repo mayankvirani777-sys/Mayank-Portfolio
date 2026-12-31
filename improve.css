@@ -1,0 +1,12 @@
+/* Featured project and "Currently learning" */
+#projects .projects-grid{display:flex;flex-direction:column;gap:32px}
+@media(min-width:801px){#projects .project-card.featured{display:grid;grid-template-columns:1fr 1.2fr}
+ #projects .featured .project-visual{height:auto}}
+#projects .featured h3{font-size:clamp(28px,3vw,42px)}
+.learning{margin-top:56px}.learning-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.learning article{padding:20px;border:1px dashed var(--t213);background:var(--t215)}.learning p{font-size:15px;line-height:1.6}
+/* Readable small text */
+.mono,.about-label,.brand small,.tool-toggle,.case-toggle,.skill-node small,.tags span,.skill-tags span,.contact-form label,.form-heading,.visual-index,.cert-info small,.cert-info span,.footer span{font-size:12px!important;letter-spacing:.5px!important}
+#contact h2,.game h2{font-family:Cinzel,serif!important}
+#projects .featured .demo-visual{display:flex;align-items:center;justify-content:center;padding:20px;height:auto}
+#projects .demo-visual .demo{margin:0;text-align:center}#projects .demo-visual video{width:auto;max-width:100%;max-height:min(520px,70vh)}

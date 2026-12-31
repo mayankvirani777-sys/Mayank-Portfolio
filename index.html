@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100f0b">
+  <meta name="description" content="Mayank Virani — Computer Science Engineering student exploring AI, machine learning, web development and connected technology.">
+  <title>Mayank Virani — Neon Nexus / MK Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="Mayank Virani | Portfolio">
+  <meta property="og:description" content="Computer Science student exploring AI, web development and connected technology.">
+  <meta property="og:type" content="website">
+<link rel="stylesheet" href="redesign.css">
+<link rel="stylesheet" href="intro.css">
+<link rel="stylesheet" href="loader.css">
+<link rel="stylesheet" href="scroll.css">
+<link rel="stylesheet" href="improve.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <div class="loader" id="loader" title="Click or press any key to skip" role="status" aria-label="Loading">
+    <b class="ld-logo">MK</b>
+    <div class="ld-game" aria-hidden="true"><i></i></div>
+    <div class="ld-marquee" aria-hidden="true"><div><span>Aspiring Web Developer</span><span>Aspiring Web Developer</span><span>Aspiring Web Developer</span><span>Aspiring Web Developer</span></div><div><span>Aspiring Web Developer</span><span>Aspiring Web Developer</span><span>Aspiring Web Developer</span><span>Aspiring Web Developer</span></div></div>
+    <div class="ld-pill"><span class="ld-load">Loading <em id="ldPct">0%</em></span><span class="ld-welcome">Welcome</span></div>
+  </div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="grain"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="hero3d" width="1331" height="1181" role="img" aria-label="3D cartoon character of Mayank working at a desk"></canvas>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-icon">M<span>.</span></span><span>MK AI<small>VIRANI / PORTFOLIO</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks"><a href="#about">About</a><a href="#projects">Work</a><a href="#journey">Journey</a><a href="#certificates">Certificates</a><a href="https://github.com/mayankvirani777-sys" target="_blank" rel="noopener">GitHub ↗</a><a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+      </div>
+      <div class="nav-tools"><button class="tool-toggle" id="themeToggle" aria-label="Switch visual theme" title="Switch theme">◐ <span>THEME</span></button><button class="sound-toggle" id="motionToggle" aria-label="Toggle motion effects" title="Toggle motion effects">✦</button></div>
+    </nav>
+  </header>
+
+  <a class="skiplink" href="#about">Skip to content</a>
+  <main>
+    <section class="hero wrap section" id="home">
+      <div class="hero-copy hero-left reveal"><p>Hello, I’m</p><h1 aria-label="Mayank Virani"><span class="n1">Mayank</span><span class="n2">Virani</span></h1><a class="btn btn-primary" href="resume.pdf" download>Download resume</a></div>
+      <div class="hero-right reveal"><p>An</p><h2 class="stack"><span class="back">AI &amp; ML</span><span>Student</span></h2><a class="btn btn-outline" href="#projects">See my work</a></div>
+      <div class="hero-stage reveal" aria-label="Mayank Virani portrait showcase">
+        <div class="stage-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="portrait-halo"></div>
+        <div class="portrait-frame" id="coreWrap">
+          <div class="portrait-glass"></div>
+          <img src="assets/mayank-profile.jpg" alt="Mayank Virani wearing a black suit and white shirt" class="profile-photo">
+          <div class="portrait-scan"></div>
+                    <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
+          <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
+        </div>
+                <div class="hud hud-bottom"><span>STATUS</span><b><i></i> CURIOUS BY DEFAULT</b></div>
+        <div class="float-label label-code">01 / BUILD <strong>{ }</strong></div>
+        <div class="float-label label-ai">02 / EXPLORE <strong>✳</strong></div>
+        <div class="stage-cross cross-one">+</div><div class="stage-cross cross-two">+</div>
+      </div>
+      <a class="scroll-cue mono" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-head reveal"><p class="about-label">About me</p><h2>Curiosity is my<br><span class="gradient">starting point.</span></h2></div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p class="lead">I'm a Computer Science Engineering student at Unitedworld Institute of Technology, Karnavati University, exploring the intersection of software, AI, and the physical world.</p>
+          <p>I'm building strong foundations in programming while learning by making things: from a mobile-controlled home automation model and an automated irrigation system to interactive web experiences and experiments with intelligent systems.</p>
+          <p>I don't claim to know everything. I enjoy the process of asking better questions, testing ideas, and improving one project at a time.</p>
+          <div class="quote-line">“Stay curious. Keep creating. Let the work speak.”</div>
+        </div>
+        <div class="about-panel reveal">
+          <div class="panel-top mono"><span>PERSONAL DATA / 001</span><span class="live"><i></i> ACTIVE</span></div>
+          <div class="data-row"><span>EDUCATION</span><strong>B.Tech · Computer Science</strong></div>
+          <div class="data-row"><span>INSTITUTE</span><strong>UIT, Karnavati University</strong></div>
+          <div class="data-row"><span>FOCUS AREAS</span><strong>AI / ML · Web Development</strong></div>
+          <div class="data-row"><span>CURRENT MODE</span><strong>Learning & building</strong></div>
+          <div class="data-row"><span>BEYOND TECH</span><strong>Badminton · Harmonium</strong></div>
+          <div class="panel-foot mono">GUJARAT, INDIA <span>EST. 2026</span></div>
+        </div>
+      </div>
+    </section>
+<section id="work" aria-hidden="true"></section>
+<section class="section skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><h2>Tools for the <span class="gradient">next idea.</span></h2><p class="section-sub">Explore the areas I'm actively learning and practicing. Select a node to see its focus.</p></div>
+        <div class="skills-explorer reveal">
+          <div class="skill-map" id="skillMap">
+            <div class="skill-orbit orbit-skill-one"></div><div class="skill-orbit orbit-skill-two"></div>
+            <button class="skill-node node-center active" data-skill="overview"><span>MV</span><small>TOOLKIT</small></button>
+            <button class="skill-node node-top" data-skill="programming"><span>⌘</span><small>CODE</small></button>
+            <button class="skill-node node-right" data-skill="web"><span>⌁</span><small>WEB</small></button>
+            <button class="skill-node node-bottom" data-skill="ai"><span>✳</span><small>AI / ML</small></button>
+            <button class="skill-node node-left" data-skill="hardware"><span>▣</span><small>HARDWARE</small></button>
+          </div>
+          <div class="skill-detail" id="skillDetail">
+            <p class="mono accent">SELECT A CONSTELLATION</p><h3>Growing through practice.</h3>
+            <p>My toolkit is a work in progress. Each skill grows through coursework, experiments, and projects.</p>
+            <div class="skill-tags"><span>C</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Arduino</span><span>Git & GitHub</span></div>
+          </div>
+        </div>
+        <p class="skill-disclaimer mono">NO INFLATED RATINGS. JUST REAL PROGRESS.</p>
+      </div>
+    </section>
+<section class="section wrap" id="projects">
+      <div class="section-head reveal"><h2>Ideas made <span class="gradient">tangible.</span></h2><p class="section-sub">A selection of projects and topics I'm building or exploring. Status labels reflect their current stage.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured reveal" data-category="iot">
+          <div class="project-visual gesture-visual"><div class="radar"><i></i><i></i><i></i><b>HOME<br>CONTROL</b></div><span class="visual-index mono">MOBILE / FAN / LIGHTS</span></div>
+          <div class="project-info"><div class="project-meta mono"><span>01 — HOME AUTOMATION</span><span class="status">LIVE MODEL</span></div><h3>Mobile-Controlled Home Automation</h3><p>A working model I built to control home appliances such as fans and lights from a mobile phone. 1st Position, 4th Bhartiya Science Techno Festival 2024.</p><div class="tags"><span>Home Automation</span><span>Mobile Control</span></div></div>
+        </article>
+        <article class="project-card featured reveal" data-category="iot">
+          <div class="project-visual demo-visual"><figure class="demo"><video controls playsinline preload="none" poster="assets/irrigation-poster.jpg" aria-label="Smart irrigation system video"><source src="assets/irrigation-demo.mp4" type="video/mp4"></video><figcaption>Concept video of the system</figcaption></figure></div>
+          <div class="project-info"><div class="project-meta mono"><span>02 — IOT & AUTOMATION</span><span class="status">PROJECT</span></div><h3>Smart Irrigation System</h3><p>A fully automated irrigation system using soil-moisture sensing and a microcontroller to determine when watering is needed. Designed to reduce unnecessary water use and manual effort.</p><div class="tags"><span>Arduino</span><span>Soil Moisture Sensor</span><span>Automation</span></div><button class="case-toggle" type="button" aria-expanded="false">OPEN CASE STUDY <span>＋</span></button><div class="case-detail" hidden><p><b>Challenge:</b> Watering by hand takes effort and can waste water.</p><p><b>Approach:</b> A soil-moisture sensor sends readings to an Arduino-based controller, which determines when watering is needed.</p><p><b>Next step:</b> Document the wiring and code, and record test results.</p></div></div>
+        </article>
+        <article class="project-card reveal" data-category="iot">
+          <div class="project-visual gesture-visual"><div class="radar"><i></i><i></i><i></i><b>GESTURE<br>DETECT</b></div><span class="visual-index mono">SENSOR_002 / VEHICLE SAFETY</span></div>
+          <div class="project-info"><div class="project-meta mono"><span>03 — LIVE PROJECT EXPOSURE</span><span class="status">COLLABORATIVE WORK</span></div><h3>Gesture Detectors in Vehicles</h3><p>Worked with a live project involving gesture detectors in vehicles. Further technical details can be added as the implementation is documented.</p><div class="tags"><span>Sensors</span><span>Embedded Systems</span><span>Exploration</span></div><button class="case-toggle" type="button" aria-expanded="false">OPEN CASE STUDY <span>＋</span></button><div class="case-detail" hidden><p><b>Challenge:</b> Explore how gesture detection can be used in vehicles.</p><p><b>Approach:</b> Gained exposure by working with a live project on vehicle gesture detectors.</p><p><b>Next step:</b> Document my own contribution and the sensors used.</p></div></div>
+        </article>
+      </div>
+      <div class="learning reveal"><h3>Currently learning</h3><div class="learning-list"><article><h4>Reinforcement Learning</h4><p>Exploring how an agent learns through actions, environmental feedback, rewards, and the balance between exploration and exploitation.</p></article><article><h4>AI Agents & Autonomous Systems</h4><p>Learning how goal-driven systems can perceive information, plan tasks, use tools, and take actions toward an objective.</p></article></div></div>
+    </section>
+<section class="section journey-section" id="journey">
+      <div class="wrap">
+        <div class="section-head reveal"><h2>Every expert was<br><span class="gradient">once a beginner.</span></h2></div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><p class="mono accent">CURRENT · FIRST YEAR</p><div><h3>B.Tech — Computer Science Engineering</h3><p>Unitedworld Institute of Technology, Karnavati University. Building core foundations in computing and exploring AI, machine learning, programming, and practical projects.</p></div></div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><p class="mono accent">ONGOING</p><div><h3>Learning through hands-on projects</h3><p>Home Automation, Smart Irrigation, Gesture Detector project exposure, Reinforcement Learning, and AI Agents.</p></div></div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span><p class="mono accent">ALWAYS</p><div><h3>Beyond the screen</h3><p>National-level badminton participation, harmonium performance, collaboration, and staying open to new perspectives.</p></div></div>
+        </div>
+      </div>
+    </section>
+<section class="section wrap" id="certificates">
+      <div class="section-head reveal"><h2>Proof of <span class="gradient">progress.</span></h2><p class="section-sub">Certificates from academics, sport, music and technology workshops. Click any card to view it full size.</p></div>
+      <div class="cert-toolbar reveal"><div class="filters" role="group" aria-label="Filter certificates"><button class="filter cert-filter active" data-cf="all">ALL <span>06</span></button><button class="filter cert-filter" data-cf="tech">TECH</button><button class="filter cert-filter" data-cf="academic">ACADEMICS</button><button class="filter cert-filter" data-cf="sport">SPORT</button><button class="filter cert-filter" data-cf="music">MUSIC</button></div><span class="mono project-count">CREDENTIAL ARCHIVE / 2022 — 2026</span></div>
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+<section class="section contact-section" id="contact">
+      <div class="wrap contact-layout">
+        <div class="contact-copy reveal"><h2>Have an idea?<br><span class="gradient">Let's build.</span></h2><p>Interested in technology, collaboration, projects, or a learning opportunity? Send a message and let's start a conversation.</p><a class="email-link" href="mailto:mayankvirani777@gmail.com">mayankvirani777@gmail.com ↗</a><div class="contact-social mono"><a href="https://github.com/mayankvirani777-sys" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/mayank-virani-6b8809317" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/mayank_virani_777" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div></div>
+        <form class="contact-form reveal" id="contactForm"><div class="form-heading mono"><span>NEW TRANSMISSION</span><span>✳</span></div><label for="senderName">YOUR NAME</label><input id="senderName" name="name" required placeholder="Enter your name"><label for="senderEmail">YOUR EMAIL</label><input id="senderEmail" name="email" type="email" required placeholder="name@example.com"><label for="senderMessage">MESSAGE</label><textarea id="senderMessage" name="message" rows="4" required placeholder="Tell me what's on your mind..."></textarea><button class="btn btn-primary" type="submit">Prepare message <span>↗</span></button><p class="form-note" id="formNote">Opens your email application with the message prepared.</p></form>
+      </div>
+    </section>
+<div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Certificate viewer"><button class="lb-close" id="lbClose" aria-label="Close">×</button><button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button><figure><img id="lbImg" alt=""><figcaption><b id="lbTitle"></b><span class="mono" id="lbMeta"></span></figcaption></figure><button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button></div>
+<section class="section wrap game" id="end"><h2>One last <span class="gradient">strike.</span></h2><p>Move your mouse or finger to steer the paddle. Tap to launch. Catch W for a wide paddle and M for extra balls, or turn on autoplay and watch.</p><div class="game-bar"><button type="button" id="gAuto" aria-pressed="false">Autoplay demo</button><button type="button" id="gPause" aria-pressed="false">Pause</button><button type="button" id="gSpeed">Speed: normal</button><button type="button" id="gRestart">Restart</button></div><canvas id="game" width="600" height="640" aria-label="Brick breaking game spelling The End"></canvas></section>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-icon">M<span>.</span></span><span>MK AI<small>VIRANI / PORTFOLIO</small></span></a><p>Designed with curiosity. Built with intention.</p><span class="mono">© <span id="year"></span> MK AI VIRANI</span></div></footer>
+
+  <script src="script.js"></script>
+    <script src="character-model.js"></script>
+  
+<script src="character3d.js"></script>
+<script src="intro.js"></script>
+<script src="scroll.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

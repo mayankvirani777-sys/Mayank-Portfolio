@@ -1,0 +1,18 @@
+/* Loading screen */
+.loader{display:block;overflow:hidden;background:#eae5ec;color:#0b0b0f;font-family:"Space Grotesk",sans-serif;cursor:pointer}
+.ld-logo{position:absolute;top:28px;left:5%;font-size:18px}
+.ld-game{position:absolute;top:28px;right:5%;width:80px;height:28px;background:repeating-linear-gradient(90deg,#0b0b0f 0 4px,transparent 4px 16px)}
+.ld-game i{position:absolute;left:18px;top:0;width:8px;height:8px;border-radius:50%;background:#a87cff;animation:ldBall .7s ease-in-out infinite alternate}
+.ld-marquee{position:absolute;top:50%;left:0;display:flex;width:max-content;translate:0 -50%;white-space:nowrap;text-transform:uppercase;font-weight:700;font-size:clamp(48px,8vw,110px);animation:ldRun 24s linear infinite}
+.ld-marquee span{padding:0 .4em}
+.ld-marquee span::after{content:"•";padding-left:.8em}
+.ld-pill{position:absolute;left:50%;top:50%;translate:-50% -50%;width:240px;height:76px;border-radius:100px;background:#0b0b0f;color:#fff;display:grid;place-items:center;text-transform:uppercase;letter-spacing:2px;font-size:18px;box-shadow:0 0 0 6px #0b0b0f,0 0 45px 14px #a87cff99;transition:width .7s cubic-bezier(.6,0,.8,.4),height .7s cubic-bezier(.6,0,.8,.4)}
+.ld-pill span{grid-area:1/1;transition:opacity .25s}
+.ld-pill em{font-style:normal;display:inline-block;min-width:4ch;text-align:right;opacity:.7}
+.ld-welcome,.ready .ld-load,.open .ld-load{opacity:0}
+.ready .ld-welcome{opacity:1}
+.open .ld-pill{width:300vmax;height:300vmax;border-radius:50%}
+.open .ld-pill span{opacity:0}
+@keyframes ldRun{to{transform:translateX(-50%)}}
+@keyframes ldBall{to{transform:translateY(20px)}}
+@media(prefers-reduced-motion:reduce){.ld-marquee,.ld-game i{animation:none}.ld-pill{transition:none}}

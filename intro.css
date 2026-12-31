@@ -1,0 +1,35 @@
+/* First page: centred character, name left, role right */
+#home{isolation:isolate;grid-template-columns:1fr 1.5fr 1fr;align-items:center;height:100vh;min-height:600px;padding:78px 0 0;gap:0}
+#home::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:radial-gradient(ellipse 30% 55% at 50% 85%,var(--t210),transparent),var(--t203)}
+.intro-character{position:absolute;left:50%;bottom:0;translate:-50% 0;height:calc(100% - 130px);max-width:100vw;object-fit:contain;object-position:bottom;pointer-events:none;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+#home .hero-left,#home .hero-right{position:relative;align-self:center;padding:0;text-align:left;font-family:"Space Grotesk",sans-serif}
+#home .hero-right{justify-self:end}
+#home p{margin:0 0 6px;color:var(--t195);font-size:clamp(18px,1.8vw,28px);letter-spacing:1px}
+#home h1,#home h2{font:600 clamp(32px,4vw,64px)/1.05 "Space Grotesk",sans-serif;text-transform:uppercase;letter-spacing:2px;color:#f1f1f4;margin:0 0 28px}
+#home h2{font-size:clamp(26px,2.8vw,44px)}
+#home .btn-primary{background:var(--t195);color:var(--t203);box-shadow:none}
+#home .scroll-cue{display:none}
+@media(max-width:800px){#home{height:auto;min-height:100vh;justify-content:flex-start;padding:90px 0 150px;gap:16px}
+.intro-character{position:static;order:-1;translate:none;height:auto;width:100%;max-height:45vh}
+#home .hero-left,#home .hero-right{align-self:center;text-align:center}
+#home h1,#home h2{margin-bottom:14px}}
+#home h2{white-space:pre-line;min-height:2.1em}
+#home .hero-right p,#home .hero-right h2{transition:opacity .3s}
+#home .hero-right.swap p,#home .hero-right.swap h2{opacity:0}
+#home h2{font-size:clamp(22px,2.2vw,32px)}
+/* name and role styling */
+#home h1{font-size:clamp(40px,5vw,80px);font-weight:700;line-height:1}
+#home h1 span{display:block;width:max-content;max-width:100%;animation:nameIn .9s 2.6s cubic-bezier(.2,.8,.2,1) backwards}
+#home h1 .n2{animation:nameIn .9s 2.8s cubic-bezier(.2,.8,.2,1) backwards,flow 5s linear infinite}
+#home h1 .n2,#home h2{background:linear-gradient(90deg,var(--t211),var(--t195),var(--t212),var(--t211)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+#home h1 .n2{filter:drop-shadow(0 0 18px var(--t213))}
+#home h2{animation:flow 5s linear infinite}
+#home .hero-right p,#home .hero-right h2{transition:opacity .3s,translate .3s}
+#home .hero-right.swap p,#home .hero-right.swap h2{translate:0 18px}
+@keyframes flow{to{background-position:200% 0}}
+@keyframes nameIn{from{opacity:0;translate:-40px 0}}
+@media(max-width:800px){#home h1 span,#home .hero-right h2{margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){#home h1 span,#home h1 .n2,#home h2{animation:none}}
+.game-bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 14px}
+.game-bar button{background:var(--t214);border:1px solid var(--t191);border-radius:6px;padding:9px 14px;cursor:pointer}
+.game-bar button[aria-pressed=true]{background:var(--t195);color:var(--t75)}

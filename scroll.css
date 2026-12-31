@@ -1,0 +1,27 @@
+/* Home -> About transition (--p goes from 0 to 1) */
+.about-label{margin:0 0 10px;color:var(--t195);font-size:18px;letter-spacing:6px;text-transform:uppercase}
+@media(min-width:801px){
+ .intro-character{position:fixed;translate:calc(-50% - var(--p,0) * 27vw) 0;scale:calc(1 - var(--p,0) * .1);transform-origin:bottom center;opacity:var(--show,1)}
+ #buddy{visibility:visible}
+ #home::before{opacity:calc(1 - var(--p,0))}
+ #home .hero-left,#home .hero-right{opacity:calc(1 - var(--p,0) * 2);translate:0 calc(var(--p,0) * 30vh)}
+ #about{min-height:100vh;padding-top:100px;padding-bottom:60px;padding-left:48%;display:flex;flex-direction:column;justify-content:center}
+ #about .section-head,#about .about-layout{opacity:clamp(0,calc(var(--p,0) * 2 - .8),1);translate:0 calc((1 - var(--p,0)) * -18vh)}
+ #about .section-head{margin-bottom:22px}
+ #about .section-head h2{font-size:clamp(30px,3.5vw,54px)}
+ #about .about-copy p{font-size:15px;line-height:1.6}
+ #about .about-copy .lead{font-size:18px}
+}
+
+/* The single 3D character */
+#home{isolation:auto}
+#home::before{z-index:-2}
+main>section#work{min-height:125vh}
+#hero3d{position:fixed;left:50%;bottom:0;margin-left:calc((100vh - 130px) * -.5635);height:calc(100vh - 130px);width:calc((100vh - 130px) * 1.127);z-index:-1;pointer-events:none;
+ --fade:0;-webkit-mask-image:linear-gradient(#000 calc(82% + var(--fade) * 18%),transparent calc(100% + var(--fade) * 18%));mask-image:linear-gradient(#000 calc(82% + var(--fade) * 18%),transparent calc(100% + var(--fade) * 18%))}
+@media(max-width:800px){
+ #hero3d{position:absolute;top:80px;bottom:auto;left:0;margin:0;width:100%;height:45vh;object-fit:contain}
+ #hero3d.behind{position:fixed;top:auto;bottom:0}
+ #home{padding-top:calc(45vh + 90px)}
+ main>section#work{min-height:125vh}
+}
